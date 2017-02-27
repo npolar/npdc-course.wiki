@@ -27,8 +27,6 @@ All NPI employees participating must be registered, as we will summarize . We an
 
 
 ##Edits
-**Draft (not visible to Internet users):** When all the field are completed, change the draft to “no”. When set to "yes" the entry is not published (it will not be a part of the statistics nor visible on the web).
-
 **Created, created by, updated, updated by:** These fields are updated automatically and only included to
 show who added the entry in case you need to contact them if something is wrong f.ex.
 
