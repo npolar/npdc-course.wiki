@@ -29,6 +29,3 @@ All NPI employees participating must be registered, as we will summarize . We an
 ##Edits
 **Created, created by, updated, updated by:** These fields are updated automatically and only included to
 show who added the entry in case you need to contact them if something is wrong f.ex.
-
-**Comment for major registration updates:** Here you can should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry and thus also the statistics afterwards.
-
