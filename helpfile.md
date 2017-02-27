@@ -4,8 +4,11 @@
 The first tab contains overview information.
 
 **Coursetype title**: Select title.
+
 **Course start date**: Start date of the course.
+
 **Course end date**: If end date is not the same as start date, add end date as well.
+
 **Course comment**: Comment about the course.
 
 
