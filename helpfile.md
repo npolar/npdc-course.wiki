@@ -5,8 +5,6 @@ The first tab contains overview information.
 
 **Coursetype title**
 
-
-##People
 ##People
 All NPI employees participating must be registered, as we will summarize . We annual statistics for NPI research days in field. If dates for NPI employees are omitted, expedition start and end dates will be used. It is not necessary to register participating collaborating partners. However, for cruises with Lance, data will be forwarded externally so it can be polite to include principal investigators by name.
 
@@ -19,12 +17,6 @@ All NPI employees participating must be registered, as we will summarize . We an
 **Phone:** The person's phone number.
 
 **Organisation:** List the person's organisation. 
-
-
-
-
-**Expedition dates:** Register the arrival and departure date of the person. If left open, this will automatically be set to the expedition start and end date. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
-
 
 ##Edits
 **Created, created by, updated, updated by:** These fields are updated automatically and only included to
