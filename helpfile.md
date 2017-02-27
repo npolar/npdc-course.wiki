@@ -3,7 +3,12 @@
 ##Course
 The first tab contains overview information.
 
-**Coursetype title**
+**Coursetype title**: Select title.
+**Course start date**: Start date of the course.
+**Course end date**: If end date is not the same as start date, add end date as well.
+**Course comment**: Comment about the course.
+
+
 
 ##People
 All NPI employees participating must be registered, as we will summarize . We annual statistics for NPI research days in field. If dates for NPI employees are omitted, expedition start and end dates will be used. It is not necessary to register participating collaborating partners. However, for cruises with Lance, data will be forwarded externally so it can be polite to include principal investigators by name.
